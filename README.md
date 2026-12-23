@@ -10,6 +10,8 @@ WindowsのブラウザでアプリをiPhoneサイズに表示し、入力や画�
 
 再生成：元の `index.html` または `demo.html` を編集したら `node scripts/build-demo.mjs` を実行します。回帰テスト：`node --test tests/demo.test.mjs`。
 
+**単一HTML実ブラウザ確認（2026-12-23）**：Chromium 143で保存したHTMLをオフライン（`file://`）起動し、内蔵支出メモで金額入力・保存・履歴表示を確認しました。全機能・iPhone実機・配信の検証ではありません。
+
 ## 起動（既存サーバー版）
 
 Node.js 20以上を用意し、このフォルダで実行します。
